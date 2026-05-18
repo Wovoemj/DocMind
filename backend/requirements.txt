@@ -1,0 +1,21 @@
+# DocMind - 基于 RAG 的本地文档智能问答系统
+# 后端依赖
+
+# Web 框架
+Flask==3.1.1
+flask-cors==5.0.1
+
+# 文档解析
+PyMuPDF==1.25.5
+
+# 向量检索
+faiss-cpu==1.10.0
+
+# Embedding（本地模型）
+sentence-transformers==4.1.0
+
+# LLM API 调用
+httpx==0.28.1
+
+# 工具
+python-dotenv==1.1.0
